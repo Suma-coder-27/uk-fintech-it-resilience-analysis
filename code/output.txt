@@ -1,0 +1,20 @@
+Total: GBP 13,685,739
+Mean: GBP 1,710,717
+Median: GBP 196,348
+Std dev: GBP 4,361,638
+Coefficient of variation: 2.55
+Barclays share of total: 91.3%
+Firm_Type
+Fintech             0.0
+Traditional Bank    2.5
+Name: Score, dtype: float64
+Theme
+Combined expense reporting only      3
+Regulatory-compelled disclosure      2
+Undisclosed incident cause           2
+Legacy infrastructure                1
+Third-party dependency               1
+Voluntary financial disclosure       1
+Voluntary resilience disclosure      1
+Independent backup infrastructure    1
+Name: count, dtype: int64
